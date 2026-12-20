@@ -4,7 +4,7 @@
 
 *Less clutter. More control.*
 
-[All releases](https://github.com/xt0725/Vantal-Client/releases) | [Report an issue](https://github.com/xt0725/Vantal-Client/issues)
+[Download latest release](https://github.com/xt0725/Vantal-Client/releases/latest) | [All releases](https://github.com/xt0725/Vantal-Client/releases) | [Report an issue](https://github.com/xt0725/Vantal-Client/issues)
 
 ---
 
@@ -12,7 +12,7 @@
 
 Vantal Client is an independent Windows launcher for Roblox, designed around convenient launch controls and customizable settings. This public repository hosts downloads and release notes only. Source code is maintained privately.
 
-> **Name change:** v0.3.9 was built before the rename. Its installer and interface still show the name "Armed Client".
+> **Coming from Armed Client?** Version numbers restart at v0.1.0, so Armed Client will not offer this update by itself. Download and run `VantalClient-Setup.exe` once.
 
 ## Features
 
@@ -27,27 +27,27 @@ Actual features vary by version. Graphics presets do not guarantee FPS gains.
 
 ## Download and installation
 
-1. Open the [releases page](https://github.com/xt0725/Vantal-Client/releases).
-2. Under **Assets**, download `ArmedClient-Setup.exe`.
-3. Close the app if it is running, then run the installer.
+1. Open the [latest release](https://github.com/xt0725/Vantal-Client/releases/latest).
+2. Under **Assets**, download `VantalClient-Setup.exe`.
+3. Close the app if it is running, then run the installer. It is not code-signed, so Windows may show a warning.
 
 **Requirements:** Windows 10 or Windows 11, 64-bit.
 
 ## Verify your download
 
-SHA-256 for the v0.3.9 installer:
+SHA-256 for the v0.1.0 installer:
 
 ```text
-d5b59c35303005986b312c819574e1cc684adb53b983d685a0bb38ae96ea366b
+0955874a3db965406e3ac27125eaa11485293093b0aa56d5a8752320ba506ae3
 ```
 
 To check the downloaded file on Windows, run:
 
 ```powershell
-Get-FileHash .\ArmedClient-Setup.exe -Algorithm SHA256
+Get-FileHash .\VantalClient-Setup.exe -Algorithm SHA256
 ```
 
-This checksum applies only to v0.3.9.
+This checksum applies only to v0.1.0.
 
 ## Safety and independence
 
